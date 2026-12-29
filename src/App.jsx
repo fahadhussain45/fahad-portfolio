@@ -6,10 +6,10 @@ const projects = [
     category: "Full Stack Development",
     description:
       "A full-stack online shopping platform with product browsing, shopping cart, user authentication and order management.",
-    image: "/public/ecommerce-product.png",
+    image: "/ecommerce-product.png",
     gallery: [
-      "/public/ecommerce-cart.png",
-      "/public/ecommerce-register.png",
+      "/ecommerce-cart.png",
+      "/ecommerce-register.png",
     ],
     technologies: ["React.js", "Node.js", "Express.js", "MongoDB"],
     type: "Personal Project",
@@ -19,10 +19,10 @@ const projects = [
     category: "Full Stack Development",
     description:
       "A hospital management web application developed for ARF Kamra.",
-    image: "/public/login_page.jpeg",
+    image: "/login_page.jpeg",
     gallery: [
-      "/public/patient registeration.jpeg",
-      "/public/product1-2.jpeg",
+      "/patient registeration.jpeg",
+      "/product1-2.jpeg",
     ],
     technologies: ["React.js", "Node.js", "Express.js", "MongoDB"],
     type: "ARF Kamra Project",
@@ -32,23 +32,23 @@ const projects = [
     category: "Full Stack Development",
     description:
       "An online learning platform designed to support course management and digital learning.",
-    image: "/public/wgtech.png",
+    image: "/wgtech.png",
     gallery: [
-      "/images/lms.png",
-      "/images/lms-2.png",
+      "/lms.png",
+      "/lms-2.png",
     ],
     technologies: ["React.js", "Node.js", "Express.js", "MongoDB"],
     type: "Personal Project",
   },
-   {
+  {
     title: "AI Based Presentation Skill Analyzer",
     category: "Artificial Intelligence",
     description:
       "An AI-powered system that analyzes presentation skills using topic relevance, audio emotion, gestures, posture, facial expressions and question-answer evaluation.",
-    image: "/public/ai-presentation.png",
+    image: "/ai-presentation.png",
     gallery: [
-      "/public/ai-presentation2.JPG",
-      "/public/ai-presentation3.JPG",
+      "/ai-presentation2.JPG",
+      "/ai-presentation3.JPG",
     ],
     technologies: [
       "Python",
@@ -226,7 +226,7 @@ function App() {
               <div className="absolute -inset-4 rounded-full bg-cyan-400/20 blur-2xl" />
               <div className="relative h-72 w-72 overflow-hidden rounded-full border-4 border-cyan-400/70 bg-[#111c30] shadow-2xl shadow-cyan-500/10 sm:h-96 sm:w-96">
                 <img
-                  src="/public/fahad-mage.jpeg"
+                  src="/fahad-mage.jpeg"
                   alt="Fahad Hussain"
                   className="h-full w-full object-cover"
                   onError={(e) => {
@@ -531,7 +531,6 @@ function App() {
             </a>
 
             <div className="mt-9 flex flex-wrap justify-center gap-7 text-sm">
-              
               <a
                 href="https://www.linkedin.com/in/fahad-hussain-b63231420/"
                 target="_blank"
