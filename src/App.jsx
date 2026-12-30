@@ -50,7 +50,7 @@ const projects = [
     category: "Artificial Intelligence",
     description:
       "An AI-powered system that analyzes presentation skills using topic relevance, audio emotion, gestures, posture, facial expressions and question-answer evaluation.",
-    image: publicImage("ai-presentation.png"),
+    image: publicImage("ai-presentation.JPG"),
     gallery: [
       publicImage("ai-presentation2.JPG"),
       publicImage("ai-presentation3.JPG"),
